@@ -200,6 +200,15 @@
   <img src="https://playwright.dev/img/playwright-logo.svg" alt="Playwright" width="40" height="40"/>
 </a>
 
+<!-- OpenCode -->
+<a href="https://opencode.ai/" target="_blank" rel="noreferrer">
+  <img src="https://opencode.ai/favicon.ico" alt="OpenCode" width="40" height="40"/>
+</a> 
+
+<a href="https://www.putty.org/" target="_blank" rel="noreferrer">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/PuTTY_Icon.svg/240px-PuTTY_Icon.svg.png" alt="PuTTY" width="40" height="40"/>
+</a>
+
 </p>
 
 
