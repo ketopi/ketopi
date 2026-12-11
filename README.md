@@ -148,11 +148,6 @@
   <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
   </a> 
 
-<!-- Supabase -->
-<a href="https://supabase.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/supabase/supabase/master/packages/common/assets/images/supabase-logo-icon.png" alt="Supabase" width="40" height="40"/>
-</a>
-
 <!-- Electron -->
 <a href="https://www.electronjs.org/" target="_blank" rel="noreferrer">
   <img src="https://www.electronjs.org/assets/img/logo.svg" alt="electron" width="40" height="40"/>
