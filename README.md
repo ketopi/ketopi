@@ -23,12 +23,12 @@
  
 ###  About Me <img align="left" src = "https://user-images.githubusercontent.com/63050133/156777293-72a6e681-2582-4a9d-ad92-09d1181d47c7.gif" width = 30px height=30px>
 
- 
-- 🔭 Currently building **Fidara Desktop | Software de Gestión Parroquial**
-- 🌱 Learning and Growing every day in **Mobile & Backend development**
-- 💡 Passionate about building **real-world solutions**
-- 📫 Reach me at **totokevin6@gmail.com**
- 
+- 💻 Software Engineer passionate about building scalable and real-world software solutions.
+- 🌱 Continuously improving my skills in Full Stack Development, while expanding my knowledge of DevOps and Observability.
+- 🧠 Always learning, experimenting with new technologies, and improving my software engineering skills.
+- 📫 Email: **totokevin6@gmail.com**
+- 💬 WhatsApp: +591 63945700 (Bolivia)
+
 <br clear="right"/>
  
 ---
