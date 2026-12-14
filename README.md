@@ -2,7 +2,9 @@
  
 # Hi there, I'm Kevin Torrez! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Software+Developer+%7C+Web+%7C+Mobile+%7C+Desktop;Full-Stack+Developer+%7C+Building+Scalable+Solutions;Mobile+Apps+%7C+Web+Platforms+%7C+Desktop+Systems" alt="Typing SVG" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=6366F1&center=true&vCenter=true&width=800&lines=Software+Engineer;Full+Stack+Developer+%7C+Web+%7C+Mobile+%7C+Desktop;Building+Scalable+Software+Solutions;Exploring+DevOps+%26+Observability" alt="Typing SVG" />
+
 
 <br/>
  
