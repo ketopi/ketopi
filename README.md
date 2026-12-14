@@ -17,6 +17,7 @@
 <a href="https://github.com/ketopi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
+
 </div>
  
 ---
@@ -209,14 +210,6 @@
 </p>
 
 
-<!-- OpenCode -->
-<!-- <a href="https://opencode.ai/" target="_blank" rel="noreferrer">
-  <img src="https://opencode.ai/favicon.ico" alt="OpenCode" width="40" height="40"/>
-</a> -->
-
-
 <div align="center">
-<!--
-![ketopi's GitHub Stats](https://github-vercel-deployment-seven.vercel.app/api?username=ketopi&show_icons=true&theme=github_dark_dimmed&rank_icon=github&include_all_commits=true)
--->
+
 </div> 
