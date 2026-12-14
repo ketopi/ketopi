@@ -1,6 +1,6 @@
 <div align="center">
  
-# Hi there, I'm Kevin Torrez! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/>
+# Hi there, I'm Kevin Torrez! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="40"/>
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=6366F1&center=true&vCenter=true&width=800&lines=Software+Engineer;Full+Stack+Developer+%7C+Web+%7C+Mobile+%7C+Desktop;Building+Scalable+Software+Solutions;Exploring+DevOps+%26+Observability" alt="Typing SVG" />
@@ -19,21 +19,25 @@
 </div>
 
 </div>
- 
----
- 
-<img align="right" alt="Coding" width="280" src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif"/>
- 
-###  About Me <img align="left" src = "https://user-images.githubusercontent.com/63050133/156777293-72a6e681-2582-4a9d-ad92-09d1181d47c7.gif" width = 30px height=30px>
 
-- 💻 Software Engineer passionate about building scalable and real-world software solutions.
-- 🌱 Continuously improving my skills in Full Stack Development, while expanding my knowledge of DevOps and Observability.
-- 🧠 Always learning, experimenting with new technologies, and improving my software engineering skills.
-- 📫 Email: **totokevin6@gmail.com**
-- 💬 WhatsApp: +591 63945700 (Bolivia)
+<h2>About Me</h2>
 
+<img align="right" width="300"
+     src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif"
+     alt="Software Development"/>
+
+Software Developer focused on building full-stack
+applications and practical software solutions,
+with experience across web, mobile, and desktop development.
+
+- **Full Stack Development:** End-to-end application development.
+- **Backend Engineering:** REST APIs, databases, and application logic.
+- **DevOps & Infrastructure:** Linux, containers, CI/CD, and monitoring.
+
+I'm passionate about solving real-world problems through
+software and continuously improving my engineering skills.
 <br clear="right"/>
- 
+
 ---
  
 ### 🛠️ Languages & Tools
